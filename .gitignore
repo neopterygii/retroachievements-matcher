@@ -1,0 +1,67 @@
+# Configuration files containing API credentials
+config.py
+
+# Project context file (local development reference)
+.context
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python bytecode files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Platform cache directories
+platforms/*/cache/
+
+# Temporary/Debug files
+debug/
+test/
+debug_*.py
+test_*.py
+temp_*/
+roms/
+*_old.py
+
+# Lock files and process files
+*.lock
+*.pid
+
+# Downloaded data files
+*.dat
+*.json.backup
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+wget-log
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Additional cache patterns to catch any root-level cache directories
+cache*/
+*_games.json
+*_rom_hashes.json
